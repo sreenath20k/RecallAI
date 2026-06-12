@@ -1,0 +1,46 @@
+01/01/2025, 07:00 PM - Rahul: Did you apply for the internship?
+01/01/2025, 07:38 PM - Sreenath: Not yet. I am updating my resume.
+01/01/2025, 07:41 PM - Rahul: Which company?
+01/01/2025, 08:16 PM - Sreenath: An AI startup working on workflow automation.
+08/01/2025, 08:45 PM - Sreenath: I submitted the internship application today.
+08/01/2025, 08:55 PM - Rahul: Good luck!
+20/01/2025, 09:23 PM - Sreenath: I got shortlisted for the interview.
+20/01/2025, 10:14 PM - Rahul: That's great news.
+25/01/2025, 11:01 PM - Rahul: How was the interview?
+26/01/2025, 12:01 AM - Sreenath: It went well.
+05/02/2025, 12:39 AM - Sreenath: I received the internship offer today.
+05/02/2025, 12:59 AM - Rahul: Congratulations!
+20/02/2025, 01:29 AM - Rahul: Did you decide which college to join?
+20/02/2025, 02:08 AM - Sreenath: I am comparing Rajagiri and Sahrdaya.
+20/02/2025, 03:04 AM - Rahul: Rajagiri has better placements.
+12/03/2025, 03:27 AM - Sreenath: I received the allotment result.
+12/03/2025, 03:59 AM - Rahul: Which college did you get?
+14/03/2025, 04:29 AM - Sreenath: I got Rajagiri.
+14/03/2025, 04:45 AM - Rahul: Nice choice.
+13/04/2025, 05:27 AM - Rahul: Any new project ideas?
+13/04/2025, 06:06 AM - Sreenath: I want to build RecallAI.
+13/04/2025, 06:19 AM - Rahul: What is that?
+13/04/2025, 06:24 AM - Sreenath: An AI assistant that remembers WhatsApp conversations.
+20/04/2025, 06:59 AM - Sreenath: The parser is complete.
+20/04/2025, 07:41 AM - Rahul: Great progress.
+27/04/2025, 08:41 AM - Sreenath: Embeddings are working.
+27/04/2025, 09:41 AM - Sreenath: FAISS retrieval is working too.
+04/05/2025, 10:07 AM - Sreenath: The RAG pipeline is complete.
+04/05/2025, 10:21 AM - Rahul: RecallAI is becoming impressive.
+14/05/2025, 11:04 AM - Rahul: Should we plan the Pondicherry trip?
+14/05/2025, 11:53 AM - Sreenath: Yes.
+17/05/2025, 12:10 PM - Rahul: Train tickets booked today.
+17/05/2025, 12:32 PM - Sreenath: What's the budget?
+17/05/2025, 12:45 PM - Rahul: Around 5000 rupees.
+06/06/2025, 12:53 PM - Sreenath: The trip was amazing.
+06/06/2025, 01:51 PM - Rahul: The beach was beautiful.
+26/06/2025, 02:02 PM - Rahul: Placement training starts next week.
+26/06/2025, 02:33 PM - Sreenath: I need to update my resume.
+26/06/2025, 03:09 PM - Rahul: A new company is visiting campus.
+26/06/2025, 03:32 PM - Sreenath: I should practice aptitude questions.
+06/07/2025, 04:26 PM - Rahul: Did you watch the Brazil match?
+06/07/2025, 04:51 PM - Sreenath: Yes. The goalkeeper was excellent.
+06/07/2025, 05:29 PM - Rahul: That goal was unbelievable.
+11/07/2025, 06:21 PM - Rahul: Have you booked the movie tickets?
+11/07/2025, 06:56 PM - Sreenath: Not yet.
+11/07/2025, 07:41 PM - Rahul: The reviews are very good.
